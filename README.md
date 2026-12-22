@@ -1,54 +1,69 @@
-<p align="center">
-  <img src="public/icons/icon-128.png" width="88" height="88" alt="Notion to PDF">
-</p>
+English · [简体中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Tiếng Việt](README.vi.md) · [Português (Brasil)](README.pt-BR.md)
 
-# Notion to PDF
+[![Notion to PDF — Add to Chrome](docs/images/en-landing.webp)](https://chromewebstore.google.com/detail/notion-to-pdf/njhenaikdhlghmdongmhiaagpdaokfho?hl=en)
 
-Save a Notion page as a PDF using Chrome’s print preview. Include collapsed sections, adjust the scale, and check the page breaks before saving. Export runs in your browser and requires no subscription.
+[↓ Add to Chrome](https://chromewebstore.google.com/detail/notion-to-pdf/njhenaikdhlghmdongmhiaagpdaokfho?hl=en)
 
-[**Add to Chrome**](https://chromewebstore.google.com/detail/notion-to-pdf/njhenaikdhlghmdongmhiaagpdaokfho) · [What’s new in 1.1.0](CHANGELOG.md)
+# Notion to PDF — Save a Notion page as a PDF
 
-## Save a page
+Keep a copy of your meeting notes, a project brief or a travel plan for offline reading. Export directly from the page and check the layout in Chrome’s print preview before saving.
 
-1. Install the extension in Chrome 120 or later and refresh any open Notion tabs.
-2. Open the document as a full page on `app.notion.com`, `notion.so`, or `notion.site`. Click the extension icon if you want to change the print settings.
-3. Click **Export PDF** in the upper right of the Notion page. Keep the tab open and review any warnings about missing content.
-4. In Chrome’s print preview, choose **Save as PDF**, check the layout, and click **Save**.
+**Local export · No subscription · Desktop Chrome 120+ · 9 interface languages**
 
-The extension removes its temporary print copy when you close the print dialog.
+![Kyoto in spring — PDF](docs/images/en-workspace.webp)
 
-## Print settings
+*This PDF came from a fictional travel note. The itinerary and checklist are preserved, while the Notion toolbar stays out of the file.*
 
-Chrome saves your preferences locally and applies them to the next export.
+## Make Notion documents easier to print and read
 
-| Option | Default | Effect |
-| --- | --- | --- |
-| Avoid splitting images | On | Keeps images on one page when possible. Very tall images may shrink. |
-| Expand toggles when exporting | Off | Opens nested toggles to capture their content, then restores their previous state. |
-| Print scale | 100% | Scales the print copy from 50% to 100%. Chrome applies any additional print scaling on top. |
+- **Avoid splitting images** · Keep each image on a single page when possible. Very tall images may shrink to fit.
+- **Expand toggles when exporting** · Include content inside supported toggles, even nested ones. The extension restores their original state after capture.
+- **Print scale** · Choose preset scales from 50% to 100%. Adjust paper size, orientation and page range in the browser print preview.
 
-For a page with a database, protected images, or embedded content, check the preview carefully. The extension can only include content it can read from the page. Open side previews as full pages before exporting.
+## How to export Notion to PDF
 
-The interface follows your browser language by default. You can also choose English, 简体中文, 日本語, 한국어, Deutsch, Français, Español, Tiếng Việt, or Português (Brasil). The document stays in its original language.
+1. Install the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/notion-to-pdf/njhenaikdhlghmdongmhiaagpdaokfho?hl=en) and refresh your Notion tab.
+2. Open the document as a full page. Click the extension icon to adjust the print settings.
+3. Click **Export PDF** at the top right. Keep the tab open and review any warnings.
+4. Choose Save as PDF in the browser print preview. Check the layout and save your file.
 
-## Privacy and permissions
+![Kyoto in spring — Export PDF](docs/images/en-export.webp)
 
-The extension uses Chrome’s `storage` permission for language and print preferences. Its content script runs on supported Notion pages to prepare the print copy. It does not send the document to a conversion service.
+*The red circle marks the extension’s button on a sample page.*
 
-The optional PDFTranslator link opens an external site with a referral tag. It does not include the page title, URL, or content, and clicking it does not upload a PDF.
+## Set it once, reuse it
+
+![Print options — Choose language](docs/images/en-settings.webp)
+
+Your language and print settings are saved on this device. Changing the interface language leaves your document in its original language. The extension uses Chrome’s `storage` permission for your preferences. The interface follows Chrome’s language unless you select another one.
+
+**Defaults** · Avoid splitting images (on) · Expand toggles when exporting (off) · Print scale (100%)
+
+## Useful to know
+
+- Incomplete content is reported before printing. Databases, protected images and external embeds may have limitations.
+- Chrome applies its own scaling on top of the extension’s scale. Leave Chrome at 100% to use only the extension’s setting.
+
+## Local export and privacy
+
+**Notion** · `app.notion.com` · `notion.so` · `notion.site`
+
+Document content is processed locally and is not uploaded to a remote conversion service. Loading the Notion page and its images may still contact their original sources. [View extension privacy policy](https://cdn.pdftranslator.org/tam/cdn/chrome-notion-to-pdf-ext/privacy-policy.html)
+
+## Need a translation?
+
+The optional [PDFTranslator.org](https://pdftranslator.org/) link opens a separate service. The extension sends no document content with the link. You choose whether to upload your saved PDF.
 
 ## Build from source
 
-Use Node.js 22 or later and npm.
+Node.js 22+ · npm
 
 ```sh
 npm ci
 npm run build
 ```
 
-Open `chrome://extensions`, enable **Developer mode**, click **Load unpacked**, and select the generated `dist` directory. After rebuilding, reload the extension and refresh the Notion tab.
-
-### Test and package
+Enable **Developer mode** at `chrome://extensions` and use **Load unpacked** to select `dist`. Run the following commands to test the extension and build a ZIP archive.
 
 ```sh
 npx playwright install chromium
@@ -56,6 +71,4 @@ npm run check
 npm run zip
 ```
 
-`npm run check` runs unit tests, builds the extension, and runs Chromium tests on synthetic pages. The tests intercept the print dialog. To check the final save step, export a page manually in Chrome.
-
-`npm run zip` builds a versioned extension archive. To regenerate the bundled icons after changing the [source image](assets/icons/notion-pdf-origami-blue.png), run `npm run icons` before building.
+[Release notes](CHANGELOG.md)

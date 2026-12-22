@@ -21,7 +21,14 @@ playwright-report/
 test-results/
 
 # Internal notes, artwork prompts and store publishing files
-/docs/
+/docs/*
+# Publish only the README illustrations and screenshots.
+!/docs/images/
+/docs/images/*
+!/docs/images/*-landing.webp
+!/docs/images/*-workspace.webp
+!/docs/images/*-export.webp
+!/docs/images/*-settings.webp
 /assets/chrome-web-store/
 /assets/icons/README.md
 /scripts/store-copy.mjs
