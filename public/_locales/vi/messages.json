@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - Công cụ xuất PDF miễn phí, không cần đăng ký gói"
+  },
+  "description": {
+    "message": "Lưu trang Notion thành PDF miễn phí trong Chrome. Mở các mục thu gọn, chỉnh tỷ lệ in và xem trước cách ngắt trang."
+  },
+  "settings": {
+    "message": "Cài đặt Notion to PDF"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - Free PDF Exporter, No Subscription"
+  },
+  "description": {
+    "message": "Save Notion pages as PDF for free in Chrome. Expand toggles, adjust print scale, and preview before saving. No document uploads."
+  },
+  "settings": {
+    "message": "Notion to PDF settings"
+  }
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Notion to PDF</title>
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+  <header class="brand">
+    <img class="brand-icon" src="icons/icon-128.png" width="40" height="40" alt="">
+    <div><h1>Notion to PDF</h1><p class="tagline" data-i18n="tagline"></p></div>
+  </header>
+  <main>
+    <div class="language-row">
+      <label for="language"><span data-icon="languages"></span><span data-i18n="chooseLanguage"></span></label>
+      <select id="language" disabled></select>
+    </div>
+    <fieldset disabled>
+      <legend data-i18n="options">打印选项</legend>
+      <label class="setting" for="avoid-image-cut">
+        <span class="setting-icon" data-icon="image"></span>
+        <span class="setting-copy"><span class="setting-name" id="avoid-label" data-i18n="avoidImageCut"></span><span class="setting-hint" id="avoid-hint" data-i18n="avoidImageCutHint"></span></span>
+        <input class="switch" id="avoid-image-cut" type="checkbox" role="switch" aria-labelledby="avoid-label" aria-describedby="avoid-hint">
+      </label>
+      <label class="setting" for="expand-toggles">
+        <span class="setting-icon" data-icon="list-tree"></span>
+        <span class="setting-copy"><span class="setting-name" id="expand-label" data-i18n="expandToggles"></span><span class="setting-hint" id="expand-hint" data-i18n="expandTogglesHint"></span></span>
+        <input class="switch" id="expand-toggles" type="checkbox" role="switch" aria-labelledby="expand-label" aria-describedby="expand-hint">
+      </label>
+      <label class="setting" for="print-scale">
+        <span class="setting-icon" data-icon="scan"></span>
+        <span class="setting-copy"><span class="setting-name" id="scale-label" data-i18n="printScale"></span><span class="setting-hint" id="scale-hint" data-i18n="printScaleHint"></span></span>
+        <select id="print-scale" aria-labelledby="scale-label" aria-describedby="scale-hint"></select>
+      </label>
+    </fieldset>
+    <div class="save-status" data-state="loading" role="status" aria-live="polite"><span class="status-icon" data-icon="check"></span><span id="status"></span></div>
+    <div class="hint"><span data-icon="info"></span><p data-i18n="hint"></p></div>
+  </main>
+  <footer>
+    <details><summary data-i18n="help"></summary><div class="help"><p data-i18n="helpExport"></p><p data-i18n="helpOptions"></p><p data-i18n="helpScale"></p><p data-i18n="helpImages"></p><p data-i18n="helpMissing"></p></div></details>
+    <span id="version"></span>
+  </footer>
+  <div class="translation-promo">
+    <a id="promo" target="_blank" rel="sponsored noopener noreferrer">
+      <span class="promo-copy"><span data-i18n="promoQuestion"></span><strong><span data-i18n="promoAction"></span><span data-icon="arrow-up-right"></span></strong></span>
+      <span class="promo-icon" data-icon="languages"></span>
+    </a>
+  </div>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

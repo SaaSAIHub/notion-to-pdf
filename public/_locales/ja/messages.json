@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - 無料PDF出力ツール（サブスク不要）"
+  },
+  "description": {
+    "message": "Notionのページを無料でPDFに保存。トグルを展開し、印刷倍率を調整して、Chromeの印刷プレビューで改ページを確認できます。文書のアップロードは不要です。"
+  },
+  "settings": {
+    "message": "Notion to PDF の設定"
+  }
+}

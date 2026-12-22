@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - 免费 PDF 导出工具，无需订阅"
+  },
+  "description": {
+    "message": "在 Chrome 中免费将 Notion 页面导出为 PDF。可展开折叠内容、调整打印缩放比例并预览分页。文档在本地处理，无需上传。"
+  },
+  "settings": {
+    "message": "Notion to PDF 设置"
+  }
+}

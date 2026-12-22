@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - Exportador de PDF gratis y sin suscripción"
+  },
+  "description": {
+    "message": "Guarda páginas de Notion en PDF gratis. Despliega secciones, ajusta la escala y revisa los saltos de página en Chrome."
+  },
+  "settings": {
+    "message": "Configuración de Notion to PDF"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - 구독 없이 쓰는 무료 PDF 내보내기 도구"
+  },
+  "description": {
+    "message": "노션 페이지를 무료로 PDF로 저장하세요. 토글을 펼치고 인쇄 배율을 조절한 뒤 Chrome 인쇄 미리보기에서 페이지 나누기를 확인하세요. 문서 업로드는 필요 없습니다."
+  },
+  "settings": {
+    "message": "Notion to PDF 설정"
+  }
+}

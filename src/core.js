@@ -1,0 +1,4 @@
+export const LIMITS = Object.freeze({ blocks: 1000, images: 50, imageBytes: 4 * 1024 ** 2, totalImageBytes: 20 * 1024 ** 2, documentChars: 32 * 1024 ** 2, captureMs: 30000, imageMs: 5000, chunkChars: 65536 });
+export function supported(url) { try { const u = new URL(url); return u.protocol === 'https:' && (u.hostname === 'app.notion.com' || ['notion.so', 'notion.site'].some(h => u.hostname === h || u.hostname.endsWith('.' + h))); } catch { return false; } }
+export function safeLink(value) { try { const u = new URL(value); return ['https:', 'http:', 'mailto:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } }
+export function validateDocument(doc) { if (!doc || doc.version !== 1 || typeof doc.title !== 'string' || !Array.isArray(doc.blocks) || !doc.blocks.length || doc.blocks.length > LIMITS.blocks || !Array.isArray(doc.warnings)) throw new Error('INVALID_DOCUMENT'); return doc; }

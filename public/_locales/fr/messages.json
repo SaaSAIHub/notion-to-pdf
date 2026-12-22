@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - Outil gratuit d’export PDF sans abonnement"
+  },
+  "description": {
+    "message": "Enregistrez vos pages Notion en PDF gratuitement. Dépliez les sections et vérifiez les sauts de page dans Chrome."
+  },
+  "settings": {
+    "message": "Paramètres de Notion to PDF"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Notion to PDF - Kostenloser PDF-Exporter ohne Abo"
+  },
+  "description": {
+    "message": "Notion-Seiten kostenlos als PDF speichern. Inhalte aufklappen, Druckgröße anpassen und Seitenumbrüche in Chrome prüfen."
+  },
+  "settings": {
+    "message": "Einstellungen für Notion to PDF"
+  }
+}

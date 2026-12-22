@@ -1,0 +1,15 @@
+import { build } from 'esbuild';
+import { cp, mkdir, readFile, rm } from 'node:fs/promises';
+import { resolve } from 'node:path';
+const root = resolve(import.meta.dirname, '..');
+const out = resolve(root, 'dist');
+if (out !== resolve(process.cwd(), 'dist')) throw new Error('Run build from project root');
+const pkg = JSON.parse(await readFile('package.json'));
+const manifest = JSON.parse(await readFile('public/manifest.json'));
+if (pkg.version !== manifest.version) throw new Error('Version mismatch');
+await rm(out, { recursive: true, force: true });
+await mkdir(out);
+await cp('public', out, { recursive: true });
+await build({ entryPoints: ['src/popup.js'], outdir: out, bundle: true, format: 'esm', target: 'chrome120' });
+await build({ entryPoints: ['src/page-entry.js'], outdir: out, bundle: true, format: 'iife', target: 'chrome120', loader: { '.css': 'text' } });
+console.log(`Built ${manifest.version}: ${out}`);

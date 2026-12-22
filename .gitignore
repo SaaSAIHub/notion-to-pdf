@@ -1,0 +1,27 @@
+node_modules/
+dist/
+artifacts/
+*.zip
+.env*
+*.log
+
+# Private configuration and local tools
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.crx
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+coverage/
+playwright-report/
+test-results/
+
+# Internal notes, artwork prompts and store publishing files
+/docs/
+/assets/chrome-web-store/
+/assets/icons/README.md
+/scripts/store-copy.mjs
